@@ -1,10 +1,10 @@
 # JT ArticleX PRO
 
-**JT ArticleX PRO v1.0.19** is a Bootstrap-native article showcase module for Joomla 6, built by [JoomTheme](https://joomtheme.com).
+**JT ArticleX PRO v1.0.20** is a Bootstrap-native article showcase module for Joomla 6, built by [JoomTheme](https://joomtheme.com).
 
 Display Joomla articles as cards, a carousel, a compact list, a media list, a featured section or a magazine layout. The module uses Joomla's core Bootstrap carousel and Web Asset Manager, with a small scoped stylesheet and no bundled CSS framework or external slider library.
 
-[Download v1.0.19](https://github.com/joomtheme/JT-ArticleX-Pro-Module/releases/download/v1.0.19/mod_jtarticlexpro_v1.0.19.zip) · [Release notes](https://github.com/joomtheme/JT-ArticleX-Pro-Module/releases/tag/v1.0.19) · [Report an issue](https://github.com/joomtheme/JT-ArticleX-Pro-Module/issues)
+[Download v1.0.20](mod_jtarticlexpro_v1.0.20.zip) · [Changelog](updates/changelog.xml) · [Report an issue](https://github.com/joomtheme/JT-ArticleX-Pro-Module/issues)
 
 ## Requirements and compatibility
 
@@ -16,7 +16,7 @@ Display Joomla articles as cards, a carousel, a compact list, a media list, a fe
 | Administrator template | Tested with Atum |
 | Languages | English and Turkish |
 
-Version 1.0.19 was tested on **Joomla 6.1.1, 6.1.4 and 6.2.0**, with PHP 8.3.32 and MariaDB 11.4. Atum is the administrator template; Cassiopeia provides the tested frontend. Third-party templates and PostgreSQL have not been tested.
+Version 1.0.19 was tested on **Joomla 6.1.1, 6.1.4 and 6.2.0**, with PHP 8.3.32 and MariaDB 11.4. Atum is the administrator template; Cassiopeia provides the tested frontend. Version 1.0.20 was checked on Joomla 6.2.2 with Cassiopeia and Helix Ultimate 2.2.11.
 
 ## Layouts
 
@@ -43,7 +43,7 @@ Version 1.0.19 was tested on **Joomla 6.1.1, 6.1.4 and 6.2.0**, with PHP 8.3.32 
 
 ## Install or update
 
-1. Download **mod_jtarticlexpro_v1.0.19.zip** from the [release](https://github.com/joomtheme/JT-ArticleX-Pro-Module/releases/tag/v1.0.19).
+1. Download [mod_jtarticlexpro_v1.0.20.zip](mod_jtarticlexpro_v1.0.20.zip).
 2. In Joomla Administrator, open **System → Install → Extensions** and upload the ZIP.
 3. Open **Content → Site Modules** and create or edit **JT ArticleX PRO**.
 4. Select content, choose a layout and template position, assign the module to menu items, and publish it.
@@ -55,6 +55,10 @@ SHA-256:
 ```text
 c0a8dae1191f960eac4b7a9cb6b7f62dc70849fbe931f45a091e91319dcea626
 ```
+
+## What's new in 1.0.20
+
+- Preserve image cropping in ratio layouts on templates without the Bootstrap object-fit utility, including Helix Ultimate 2.2.11.
 
 ## What's new in 1.0.19
 
@@ -89,7 +93,7 @@ Versioned update metadata and changelog entries are maintained in [`updates/upda
 | Path | Contents |
 | --- | --- |
 | `mod_jtarticlexpro/` | Editable module sources, manifest, layouts, assets and translations |
-| `mod_jtarticlexpro_v1.0.19.zip` | Installable release package |
+| `mod_jtarticlexpro_v1.0.20.zip` | Installable release package |
 | `tools/build-package.py` | Deterministic ZIP builder |
 | `tests/` | Joomla integration tests, browser checks and fixture setup |
 | `updates/` | Joomla update-server and changelog XML |

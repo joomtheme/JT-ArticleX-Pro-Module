@@ -5,6 +5,10 @@
  * @license     GNU General Public License version 2 or later; see LICENSE.txt
  */
 
+.jt-articlex-pro .ratio > img.object-fit-cover {
+  object-fit: cover;
+}
+
 .jt-articlex-pro .jt-articlex-pro-control {
   width: 2rem;
   height: 2rem;

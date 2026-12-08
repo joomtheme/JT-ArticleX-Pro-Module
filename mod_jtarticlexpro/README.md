@@ -1,4 +1,4 @@
-# JT ArticleX PRO v1.0.19
+# JT ArticleX PRO v1.0.20
 
 Bootstrap-native article showcase and carousel module for Joomla 6.
 
@@ -36,6 +36,10 @@ Bootstrap-native article showcase and carousel module for Joomla 6.
 Install through Joomla Administrator > System > Install > Extensions. Then create or edit a Site Module and choose **JT ArticleX PRO**.
 
 The module keeps frontend output Bootstrap-native and template override friendly. The small packaged CSS file only provides the sizing rules that Bootstrap utilities do not cover and is registered through Joomla's Web Asset Manager.
+
+## 1.0.20
+
+- Preserve image cropping in ratio layouts on templates without the Bootstrap object-fit utility, including Helix Ultimate 2.2.11.
 
 ## 1.0.19
 

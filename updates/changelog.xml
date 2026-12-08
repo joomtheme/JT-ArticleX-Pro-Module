@@ -3,6 +3,17 @@
     <changelog>
         <element>mod_jtarticlexpro</element>
         <type>module</type>
+        <version>1.0.20</version>
+        <fix>
+            <item>Preserve image cropping in ratio layouts on templates without the Bootstrap object-fit utility, including Helix Ultimate 2.2.11.</item>
+        </fix>
+        <note>
+            <item>Validated on Joomla 6.2.2 with Cassiopeia and Helix Ultimate 2.2.11.</item>
+        </note>
+    </changelog>
+    <changelog>
+        <element>mod_jtarticlexpro</element>
+        <type>module</type>
         <version>1.0.19</version>
         <change>
             <item>Adopted Joomla database injection in the article helper.</item>
